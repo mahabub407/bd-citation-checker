@@ -1,0 +1,30 @@
+# Claude Code settings and history stay local: never commit them
+.claude/
+.claude
+CLAUDE.local.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Drafts and reports you check locally
+*.report.md
+report.md
+report.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,44 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  no-claude-files:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make sure no .claude files are in the repo
+        run: |
+          if git ls-files | grep -E '(^|/)\.claude(/|$)'; then
+            echo "A .claude file or folder was committed. Remove it: Claude Code settings stay local." && exit 1
+          fi
+          grep -qxF '.claude/' .gitignore || { echo ".gitignore must block .claude/"; exit 1; }
+
+  test:
+    needs: no-claude-files
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: ["3.9", "3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install -e ".[test]"
+      - run: python -m pytest -q
+      - name: The example draft gives the expected errors
+        shell: bash
+        run: |
+          set +e
+          bdcite check examples/ai_draft.txt --problems-only
+          status=$?
+          set -e
+          test "$status" -eq 1

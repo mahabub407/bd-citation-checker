@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bdcite"
+version = "0.1.0"
+description = "Check the Bangladesh laws, sections and case reports cited in a legal draft, in English or Bangla, against the Laws of Bangladesh."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "mahabub407" }]
+keywords = ["bangladesh", "law", "legal", "citations", "hallucination", "ai", "bdlaws", "dlr"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Legal Industry",
+  "Natural Language :: Bengali",
+  "Natural Language :: English",
+  "Topic :: Text Processing",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+bdcite = "bdcite.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mahabub407/bd-citation-checker"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+bdcite = ["data/*.json", "data/*.json.gz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

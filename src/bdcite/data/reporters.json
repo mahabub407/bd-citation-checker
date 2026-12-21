@@ -1,0 +1,237 @@
+{
+ "_about": "Bangladesh law reports the checker knows. first_year is the year of volume 1. 'volume_rule' says how volume and year relate: 'yearly' means one volume a year (volume = year - first_year + 1); 'table' means the exact volume years are listed; 'none' means no volume check. 'confirmed' says whether the rule was checked against a published source (sources in the README). Unconfirmed rules only give warnings.",
+ "reporters": {
+  "DLR": {
+   "name": "Dhaka Law Reports",
+   "first_year": 1949,
+   "volume_rule": "yearly",
+   "confirmed": true,
+   "divisions": [
+    "AD",
+    "HCD",
+    "HC",
+    "SC",
+    "Dhaka",
+    "Dacca",
+    "Dac",
+    "WP",
+    "Lah",
+    "Kar",
+    "Pesh",
+    "Quetta",
+    "FC"
+   ]
+  },
+  "BLD": {
+   "name": "Bangladesh Legal Decisions",
+   "first_year": 1981,
+   "volume_rule": "yearly",
+   "confirmed": false,
+   "divisions": [
+    "AD",
+    "HCD",
+    "HC"
+   ]
+  },
+  "BLC": {
+   "name": "Bangladesh Law Chronicles",
+   "first_year": 1996,
+   "volume_rule": "yearly",
+   "confirmed": false,
+   "divisions": [
+    "AD",
+    "HCD",
+    "HC"
+   ]
+  },
+  "BLT": {
+   "name": "Bangladesh Law Times",
+   "first_year": 1993,
+   "volume_rule": "yearly",
+   "confirmed": false,
+   "divisions": [
+    "AD",
+    "HCD",
+    "HC"
+   ]
+  },
+  "MLR": {
+   "name": "Mainstream Law Reports",
+   "first_year": 1996,
+   "volume_rule": "yearly",
+   "confirmed": false,
+   "divisions": [
+    "AD",
+    "HCD",
+    "HC"
+   ]
+  },
+  "ADC": {
+   "name": null,
+   "first_year": 2004,
+   "volume_rule": "yearly",
+   "confirmed": false,
+   "divisions": [
+    "AD"
+   ]
+  },
+  "BCR": {
+   "name": "Bangladesh Case Reports",
+   "first_year": 1981,
+   "volume_rule": "none",
+   "confirmed": false,
+   "divisions": [
+    "AD",
+    "HCD",
+    "HC"
+   ]
+  },
+  "BTD": {
+   "name": "Bangladesh Tax Decisions",
+   "first_year": 1972,
+   "volume_rule": "none",
+   "confirmed": false,
+   "divisions": [
+    "AD",
+    "HCD",
+    "HC"
+   ]
+  },
+  "ALR": {
+   "name": null,
+   "first_year": null,
+   "volume_rule": "none",
+   "confirmed": false,
+   "divisions": [
+    "AD"
+   ]
+  },
+  "LM": {
+   "name": null,
+   "first_year": null,
+   "volume_rule": "none",
+   "confirmed": false,
+   "divisions": [
+    "AD",
+    "HCD"
+   ]
+  },
+  "LNJ": {
+   "name": null,
+   "first_year": null,
+   "volume_rule": "none",
+   "confirmed": false,
+   "divisions": [
+    "AD",
+    "HCD"
+   ]
+  },
+  "CLR": {
+   "name": null,
+   "first_year": null,
+   "volume_rule": "none",
+   "confirmed": false,
+   "divisions": [
+    "AD",
+    "HCD"
+   ]
+  },
+  "LG": {
+   "name": "Law Guardian",
+   "first_year": 2004,
+   "volume_rule": "none",
+   "confirmed": false,
+   "divisions": [
+    "AD",
+    "HCD"
+   ]
+  },
+  "SCOB": {
+   "name": "Supreme Court Online Bulletin",
+   "first_year": 2015,
+   "volume_rule": "table",
+   "confirmed": true,
+   "divisions": [
+    "AD",
+    "HCD"
+   ],
+   "free_url": "https://www.supremecourt.gov.bd/resources/bulletin/{volume}_SCOB_{year}.pdf",
+   "volume_years": {
+    "1": [
+     2015
+    ],
+    "2": [
+     2015
+    ],
+    "3": [
+     2015
+    ],
+    "4": [
+     2015
+    ],
+    "5": [
+     2015
+    ],
+    "6": [
+     2015,
+     2016
+    ],
+    "7": [
+     2016
+    ],
+    "8": [
+     2016
+    ],
+    "9": [
+     2017
+    ],
+    "10": [
+     2018
+    ],
+    "11": [
+     2018,
+     2019
+    ],
+    "12": [
+     2019
+    ],
+    "13": [
+     2020
+    ],
+    "14": [
+     2020
+    ],
+    "15": [
+     2021
+    ],
+    "16": [
+     2022
+    ],
+    "17": [
+     2023
+    ],
+    "18": [
+     2023
+    ],
+    "19": [
+     2024
+    ]
+   }
+  }
+ },
+ "divisions": {
+  "AD": "Appellate Division",
+  "HCD": "High Court Division",
+  "HC": "High Court Division",
+  "SC": "Supreme Court of Pakistan (before 1972)",
+  "Dhaka": "Dacca High Court (before 1972)",
+  "Dacca": "Dacca High Court (before 1972)",
+  "Dac": "Dacca High Court (before 1972)",
+  "WP": "West Pakistan High Court (before 1972)",
+  "Lah": "Lahore High Court (before 1972)",
+  "Kar": "Karachi High Court (before 1972)",
+  "Pesh": "Peshawar High Court (before 1972)",
+  "Quetta": "Quetta High Court (before 1972)",
+  "FC": "Federal Court of Pakistan (before 1956)"
+ }
+}
